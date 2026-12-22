@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="168" viewBox="0 0 204 168" role="img" aria-label="Strawberry Milk Energy Tile">
+  <style>
+    @keyframes steamRise {
+      0% { transform: translateY(4px); opacity: 0.25; }
+      50% { transform: translateY(-4px); opacity: 0.9; }
+      100% { transform: translateY(-9px); opacity: 0.15; }
+    }
+    .st1 { animation: steamRise 2.4s ease-in-out infinite; }
+    .st2 { animation: steamRise 2.4s ease-in-out infinite 0.7s; }
+  </style>
+    <defs>
+    <pattern id="grid-204-168" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#FBE4EC" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="4" y="4" width="198" height="162" rx="15" fill="#F3D3DF" opacity="0.55"/>
+  <rect x="1" y="1" width="200" height="164" rx="15" fill="#FFFFFF" stroke="#F5C6D6" stroke-width="1.5"/>
+  <rect x="2" y="2" width="198" height="162" rx="14" fill="url(#grid-204-168)" opacity="0.7"/>
+  
+  <rect x="1" y="1" width="202" height="32" rx="14" fill="#FFF0F5"/>
+  <rect x="1" y="18" width="202" height="15" fill="#FFF0F5"/>
+  <line x1="1" y1="33" x2="203" y2="33" stroke="#F5C6D6" stroke-width="1"/>
+  <circle cx="18" cy="17" r="4.5" fill="#F06292"/>
+  <circle cx="32" cy="17" r="4.5" fill="#6BB8F6"/>
+  <circle cx="46" cy="17" r="4.5" fill="#F0B156"/>
+  <text x="62" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4A3341" letter-spacing="0.4">FUEL.BREW</text>
+
+  <!-- Rising steam -->
+  <path d="M 88 64 Q 83 56 89 48" fill="none" stroke="#F06292" stroke-width="2" stroke-linecap="round" class="st1"/>
+  <path d="M 106 62 Q 111 54 105 46" fill="none" stroke="#6BB8F6" stroke-width="2" stroke-linecap="round" class="st2"/>
+
+  <!-- Cute strawberry milk mug -->
+  <g transform="translate(66, 68)">
+    <!-- Handle -->
+    <path d="M 56 12 C 70 12 70 36 56 36" fill="none" stroke="#EB98B4" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Cup body -->
+    <rect x="4" y="4" width="54" height="44" rx="12" fill="#FFF0F5" stroke="#EB98B4" stroke-width="1.8"/>
+    <!-- Pink drink top -->
+    <ellipse cx="31" cy="10" rx="22" ry="5.5" fill="#FFD6E4" stroke="#F06292" stroke-width="1.2"/>
+    <!-- Cute kawaii face on mug -->
+    <circle cx="22" cy="28" r="2.2" fill="#4A3341"/>
+    <circle cx="40" cy="28" r="2.2" fill="#4A3341"/>
+    <path d="M 28 31 Q 31 34 34 31" fill="none" stroke="#F06292" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="16" cy="31" rx="3" ry="1.6" fill="#FFB7C5"/>
+    <ellipse cx="46" cy="31" rx="3" ry="1.6" fill="#FFB7C5"/>
+    <!-- Saucer -->
+    <ellipse cx="31" cy="50" rx="34" ry="4.5" fill="#FFD6E4" stroke="#F5C6D6" stroke-width="1"/>
+  </g>
+
+  <text x="102" y="138" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#4A3341">草莓热牛奶</text>
+  <text x="102" y="154" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#5DC2A0">ENERGY: 100% READY</text>
+</svg>

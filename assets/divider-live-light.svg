@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="42" viewBox="0 0 846 42" role="img" aria-label="樱花数据看板 · LIVE TELEMETRY">
+  <line x1="16" y1="21" x2="258.0" y2="21" stroke="#F5C6D6" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="588.0" y1="21" x2="830" y2="21" stroke="#F5C6D6" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <g transform="translate(24.0,21.0)" opacity="0.9"><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(0)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(72)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(144)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(216)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(288)"/><circle cx="0" cy="0" r="2.0" fill="#F0B156"/></g>
+  <g transform="translate(822.0,21.0)" opacity="0.9"><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(0)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(72)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(144)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(216)"/><ellipse cx="0" cy="-5.5" rx="3.1" ry="5.0" fill="#FFB7C5" transform="rotate(288)"/><circle cx="0" cy="0" r="2.0" fill="#F0B156"/></g>
+  <rect x="272.0" y="6" width="302.0" height="30" rx="15" fill="#FFFFFF" stroke="#EB98B4" stroke-width="1.4"/>
+  <circle cx="288.0" cy="21" r="3.5" fill="#F06292"/>
+  <circle cx="558.0" cy="21" r="3.5" fill="#6BB8F6"/>
+  <text x="423.0" y="25.2" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#4A3341" letter-spacing="0.4">樱花数据看板 · LIVE TELEMETRY</text>
+</svg>

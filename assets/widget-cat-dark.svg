@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="168" viewBox="0 0 418 168" role="img" aria-label="Sakura Kitty Desk Companion">
+  <style>
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(10deg); }
+    }
+    @keyframes kittyBlink {
+      0%, 45%, 49%, 100% { transform: scaleY(1); }
+      47% { transform: scaleY(0.1); }
+    }
+    @keyframes heartFloat {
+      0%, 100% { transform: translateY(0px); opacity: 0.75; }
+      50% { transform: translateY(-5px); opacity: 1; }
+    }
+    .tail { transform-box: fill-box; transform-origin: left bottom; animation: tailWag 2.6s ease-in-out infinite; }
+    .k-eye { transform-box: fill-box; transform-origin: center; animation: kittyBlink 4.4s infinite; }
+    .heart { animation: heartFloat 2.8s ease-in-out infinite; }
+  </style>
+    <defs>
+    <pattern id="grid-418-168" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#2D233D" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <rect x="4" y="4" width="412" height="162" rx="15" fill="#110D18" opacity="0.55"/>
+  <rect x="1" y="1" width="414" height="164" rx="15" fill="#221B2E" stroke="#48365E" stroke-width="1.5"/>
+  <rect x="2" y="2" width="412" height="162" rx="14" fill="url(#grid-418-168)" opacity="0.7"/>
+  
+  <rect x="1" y="1" width="416" height="32" rx="14" fill="#2C223B"/>
+  <rect x="1" y="18" width="416" height="15" fill="#2C223B"/>
+  <line x1="1" y1="33" x2="417" y2="33" stroke="#48365E" stroke-width="1"/>
+  <circle cx="18" cy="17" r="4.5" fill="#FF8EB3"/>
+  <circle cx="32" cy="17" r="4.5" fill="#86CFFF"/>
+  <circle cx="46" cy="17" r="4.5" fill="#FFD080"/>
+  <text x="62" y="21.5" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FCECF3" letter-spacing="0.4">KITTY_COMPANION.APP</text>
+  <rect x="311" y="8" width="95" height="18" rx="9" fill="#4A2742"/>
+  <text x="358.5" y="20.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FF8EB3">MOOD: SWEET</text>
+
+  <!-- Cute desk ground -->
+  <rect x="20" y="136" width="378" height="14" rx="7" fill="#2C223B" stroke="#48365E" stroke-width="1"/>
+
+  <!-- Pixel-styled cozy kitty on left -->
+  <g transform="translate(36, 52)">
+    <!-- Tail -->
+    <path d="M 80 76 Q 104 68 99 48" fill="none" stroke="#422E3D" stroke-width="6" stroke-linecap="round" class="tail"/>
+    <path d="M 80 76 Q 104 68 99 48" fill="none" stroke="#FFF4F8" stroke-width="3.2" stroke-linecap="round" class="tail"/>
+    <!-- Body -->
+    <ellipse cx="52" cy="68" rx="30" ry="22" fill="#FFF4F8" stroke="#422E3D" stroke-width="1.8"/>
+    <!-- Cute blue ribbon collar echoing avatar -->
+    <path d="M 33 56 Q 52 63 71 56" fill="none" stroke="#86CFFF" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="52" cy="62" r="3.6" fill="#FFD080" stroke="#422E3D" stroke-width="1"/>
+    <!-- Ears -->
+    <polygon points="26,28 32,6 47,22" fill="#FFF4F8" stroke="#422E3D" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="31,24 34,12 43,21" fill="#FF8EB3"/>
+    <polygon points="78,28 72,6 57,22" fill="#FFF4F8" stroke="#422E3D" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="73,24 70,12 61,21" fill="#FF8EB3"/>
+    <!-- Head -->
+    <ellipse cx="52" cy="37" rx="29" ry="22" fill="#FFF4F8" stroke="#422E3D" stroke-width="1.8"/>
+    <g transform="translate(72.0,18.0)" opacity="0.98"><ellipse cx="0" cy="-4.8" rx="2.7" ry="4.5" fill="#FF8EB3" transform="rotate(0)"/><ellipse cx="0" cy="-4.8" rx="2.7" ry="4.5" fill="#FF8EB3" transform="rotate(72)"/><ellipse cx="0" cy="-4.8" rx="2.7" ry="4.5" fill="#FF8EB3" transform="rotate(144)"/><ellipse cx="0" cy="-4.8" rx="2.7" ry="4.5" fill="#FF8EB3" transform="rotate(216)"/><ellipse cx="0" cy="-4.8" rx="2.7" ry="4.5" fill="#FF8EB3" transform="rotate(288)"/><circle cx="0" cy="0" r="1.7" fill="#FFD080"/></g>
+    <!-- Eyes -->
+    <g class="k-eye">
+      <circle cx="41" cy="36" r="3.8" fill="#6BC4FF"/>
+      <circle cx="42.3" cy="34.6" r="1.3" fill="#FFFFFF"/>
+      <circle cx="63" cy="36" r="3.8" fill="#6BC4FF"/>
+      <circle cx="64.3" cy="34.6" r="1.3" fill="#FFFFFF"/>
+    </g>
+    <!-- Blush & smile -->
+    <ellipse cx="32" cy="42" rx="4" ry="2.2" fill="#FF7AA8" opacity="0.75"/>
+    <ellipse cx="72" cy="42" rx="4" ry="2.2" fill="#FF7AA8" opacity="0.75"/>
+    <path d="M 48 41 Q 50 44 52 41 Q 54 44 56 41" fill="none" stroke="#422E3D" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Paws -->
+    <ellipse cx="39" cy="86" rx="8" ry="4.5" fill="#FFF4F8" stroke="#422E3D" stroke-width="1.5"/>
+    <ellipse cx="65" cy="86" rx="8" ry="4.5" fill="#FFF4F8" stroke="#422E3D" stroke-width="1.5"/>
+  </g>
+
+  <!-- Floating mini heart (outer translate + inner animation) -->
+  <g transform="translate(128, 52)">
+    <g class="heart">
+      <path d="M 7 12 C 7 12 0 7.5 0 3.8 C 0 1.6 1.7 0 3.8 0 C 5.2 0 6.4 0.8 7 2 C 7.6 0.8 8.8 0 10.2 0 C 12.3 0 14 1.6 14 3.8 C 14 7.5 7 12 7 12 Z" fill="#FF8EB3"/>
+    </g>
+  </g>
+
+  <!-- Journal speech bubble -->
+  <g transform="translate(154, 48)">
+    <rect x="0" y="0" width="242" height="76" rx="14" fill="#2C223B" stroke="#8A567C" stroke-width="1.4"/>
+    <polygon points="0,34 -11,40 0,46" fill="#2C223B" stroke="#8A567C" stroke-width="1.4" stroke-linejoin="round"/>
+    <rect x="-2" y="34.5" width="4" height="11" fill="#2C223B"/>
+    <text x="16" y="27" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#FCECF3">喵~ 欢迎来到我的樱花小花园</text>
+    <text x="16" y="49" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#BA9FB3">写代码、挖协议、攒奇思妙想</text>
+    <text x="16" y="66" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF8EB3">BUGS: 0  ·  SAKURA: MAX</text>
+  </g>
+</svg>
